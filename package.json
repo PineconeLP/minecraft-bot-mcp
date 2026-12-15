@@ -22,10 +22,13 @@
   "author": "PineconeLP",
   "license": "ISC",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
-    "minecraft-data": "^3.111.0",
-    "mineflayer": "^4.37.1"
+    "minecraft-data": "^3.120.0",
+    "mineflayer": "^4.39.1"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

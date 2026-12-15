@@ -18,6 +18,10 @@ export function createConnectTool({ botRegistry }: ToolContext): Tool {
         username: z
           .string()
           .regex(/^[a-zA-Z0-9_]+$/, "Username must be alphanumeric"),
+        version: z
+          .string()
+          .optional()
+          .describe("Minecraft Java version (for example, 26.1). Omit to auto-detect."),
       },
     },
     handler: async (args) => {
@@ -27,6 +31,7 @@ export function createConnectTool({ botRegistry }: ToolContext): Tool {
           port: args.port,
           username: args.username,
           auth: "offline",
+          version: args.version,
         });
 
         const botId = botRegistry.add(bot);

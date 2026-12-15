@@ -4,6 +4,8 @@ An MCP server to create and orchestrate multiple Minecraft bots via [Mineflayer]
 
 ## Installation
 
+Requires Node.js 22 or newer.
+
 Add the server to your MCP client's config:
 
 ```json
@@ -25,7 +27,7 @@ Add the server to your MCP client's config:
 
 | Tool | Description |
 |------|-------------|
-| `connect` | Connect a bot to a Minecraft server. Returns a `botId` to control the bot in subsequent calls. |
+| `connect` | Connect a bot to a Minecraft server. Pass `version: "26.1"` to select Minecraft Java 26.1, or omit `version` to auto-detect. Returns a `botId` to control the bot in subsequent calls. |
 | `disconnect` | Disconnect a bot from the server. |
 | `respawn` | Respawn the bot after it has died. |
 | `read-chat` | Read recent chat messages seen by a bot. Accepts an optional `limit` for the number of recent messages to return. |
